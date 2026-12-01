@@ -1,0 +1,9 @@
+{
+  "version": "0.3.0",
+  "target": "Apex S3 / R5Reloaded",
+  "mrvn_revision": "5faeff634db19a59901420ca65d2a9ffc1bf4fe5",
+  "original_map": "https://www.planetminecraft.com/project/the-original-survival-games-map/",
+  "source_bsp_sha256": "9a5193b9a1d032c0f68b8f4238a7c5a16ed978b0e1d516da0a9f34539a8c6f39",
+  "game_assets_distributed": false,
+  "local_preparation_required": true
+}

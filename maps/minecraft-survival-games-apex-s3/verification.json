@@ -1,0 +1,20 @@
+{
+  "version": "0.3.0",
+  "target": "Apex S3 / R5Reloaded SDK 2.3",
+  "distribution": "Converted map payload with required local asset preparation",
+  "geometry_sha256": "9a5193b9a1d032c0f68b8f4238a7c5a16ed978b0e1d516da0a9f34539a8c6f39",
+  "local_asset_preparation": "passed, using owned Minecraft 1.20.6 and decoded R5 files",
+  "rebuilt_asset_inventory_matches_tested_package": {
+    "world": 236,
+    "chests_and_doors": 35
+  },
+  "archive_integrity": "passed",
+  "excluded_from_public_archives": [
+    "Extracted game textures",
+    "Native shader buffers",
+    "Complete native game scripts",
+    "Original Minecraft world"
+  ],
+  "original_prepared_build_runtime": "Rendered TDM and Survival; see README for coverage and limits",
+  "unverified": ["multiplayer", "door use-key/controller interaction", "second map load in the same rendered client"]
+}

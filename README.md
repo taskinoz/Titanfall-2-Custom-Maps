@@ -23,6 +23,10 @@ disclosure and links to every original.
 | [Surf Me](maps/source-surf-me) | `mp_source_surf_me` | 0.1.1 | Released preview |
 | [Surf Beginner](maps/source-surf-beginner) | `mp_source_surf_beginner` | 0.2.1 | Released preview |
 
+## Apex Season 3 / R5Reloaded
+
+[Survival Games (Minecraft), Apex S3 0.3.0](maps/minecraft-survival-games-apex-s3) ports the larger island, glass enclosure, animated loot chests and iron doors. Its release payload requires local asset preparation from owned Minecraft/R5Reloaded files; it is separate from the Northstar map and does not install through Northstar Thunderstore.
+
 ## Game modes
 
 | Mode | Mod | Status |

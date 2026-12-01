@@ -1,0 +1,110 @@
+{
+  "source_world": ".local\\respawn\\survival-games\\sg-upgraded.zip",
+  "bounds": [
+    -2077,
+    36,
+    -1120,
+    -1077,
+    159,
+    -120
+  ],
+  "source_blocks": 8,
+  "doors": [
+    {
+      "id": "mrvn_mc_iron_door_0000",
+      "source_cell": [
+        -1705,
+        72,
+        -752
+      ],
+      "origin": [
+        -6100.5,
+        6292.5,
+        384
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "model": "iron_negative",
+      "is_left": true,
+      "source_facing": "west",
+      "source_hinge": "left",
+      "source_open": false,
+      "link": null
+    },
+    {
+      "id": "mrvn_mc_iron_door_0001",
+      "source_cell": [
+        -1703,
+        63,
+        -860
+      ],
+      "origin": [
+        -6043.5,
+        11515.5,
+        -48
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "model": "iron_negative",
+      "is_left": true,
+      "source_facing": "east",
+      "source_hinge": "left",
+      "source_open": false,
+      "link": null
+    },
+    {
+      "id": "mrvn_mc_iron_door_0002",
+      "source_cell": [
+        -1574,
+        59,
+        -647
+      ],
+      "origin": [
+        148.5,
+        1252.5,
+        -240
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "model": "iron_negative",
+      "is_left": true,
+      "source_facing": "north",
+      "source_hinge": "left",
+      "source_open": false,
+      "link": null
+    },
+    {
+      "id": "mrvn_mc_iron_door_0003",
+      "source_cell": [
+        -1115,
+        40,
+        -721
+      ],
+      "origin": [
+        22219.5,
+        4843.5,
+        -1152
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "model": "iron_negative",
+      "is_left": true,
+      "source_facing": "south",
+      "source_hinge": "left",
+      "source_open": false,
+      "link": null
+    }
+  ]
+}

@@ -1,0 +1,3384 @@
+{
+  "chests": [
+    {
+      "id": "mrvn_mc_chest_0000",
+      "origin": [
+        -18216.0,
+        -15288.0,
+        -480
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1957,
+          54,
+          -302
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0001",
+      "origin": [
+        -18024.0,
+        -14808.0,
+        -480
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1953,
+          54,
+          -312
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0002",
+      "origin": [
+        -17976.0,
+        -15192.0,
+        -144
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1952,
+          61,
+          -304
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0003",
+      "origin": [
+        -17928.0,
+        -11688.0,
+        48
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1951,
+          65,
+          -377
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0004",
+      "origin": [
+        -17928.0,
+        -13560.0,
+        48
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1951,
+          65,
+          -338
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0005",
+      "origin": [
+        -17736.0,
+        -15336.0,
+        0
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1947,
+          64,
+          -301
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0006",
+      "origin": [
+        -17112.0,
+        16152.0,
+        0
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1934,
+          64,
+          -957
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0007",
+      "origin": [
+        -16536.0,
+        -11880.0,
+        48
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1922,
+          65,
+          -373
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0008",
+      "origin": [
+        -15960.0,
+        -13944.0,
+        480
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1910,
+          74,
+          -330
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0009",
+      "origin": [
+        -15096.0,
+        2520.0,
+        -720
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1892,
+          49,
+          -673
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0010",
+      "origin": [
+        -14184.0,
+        -19752.0,
+        240
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1873,
+          69,
+          -209
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0011",
+      "origin": [
+        -14088.0,
+        -1800.0,
+        -864
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1871,
+          46,
+          -583
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0012",
+      "origin": [
+        -14088.0,
+        -6216.0,
+        96
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1871,
+          66,
+          -491
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0013",
+      "origin": [
+        -13848.0,
+        6936.0,
+        -816
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1866,
+          47,
+          -765
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0014",
+      "origin": [
+        -13080.0,
+        -20328.0,
+        624
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1850,
+          77,
+          -197
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0015",
+      "origin": [
+        -13032.0,
+        4872.0,
+        -576
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1849,
+          52,
+          -722
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0016",
+      "origin": [
+        -12984.0,
+        4872.0,
+        -576
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1848,
+          52,
+          -722
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0017",
+      "origin": [
+        -12360.0,
+        18552.0,
+        -768
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1835,
+          48,
+          -1007
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0018",
+      "origin": [
+        -11256.0,
+        8376.0,
+        -720
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1812,
+          49,
+          -795
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0019",
+      "origin": [
+        -11112.0,
+        -5688.0,
+        288
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1809,
+          70,
+          -502
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0020",
+      "origin": [
+        -10824.0,
+        -1944.0,
+        48
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1803,
+          65,
+          -580
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0021",
+      "origin": [
+        -10152.0,
+        -9576.0,
+        -432
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1789,
+          55,
+          -421
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0022",
+      "origin": [
+        -10008.0,
+        -16440.0,
+        96
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1786,
+          66,
+          -278
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0023",
+      "origin": [
+        -9720.0,
+        1800.0,
+        -240
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1780,
+          59,
+          -658
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0024",
+      "origin": [
+        -9624.0,
+        2904.0,
+        -336
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1778,
+          57,
+          -681
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0025",
+      "origin": [
+        -8760.0,
+        10008.0,
+        -720
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1760,
+          49,
+          -829
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0026",
+      "origin": [
+        -7320.0,
+        6648.0,
+        -336
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1730,
+          57,
+          -759
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0027",
+      "origin": [
+        -6600.0,
+        792.0,
+        -432
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1715,
+          55,
+          -637
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0028",
+      "origin": [
+        -6408.0,
+        1272.0,
+        -432
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1711,
+          55,
+          -647
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0029",
+      "origin": [
+        -6360.0,
+        -20040.0,
+        -480
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1710,
+          54,
+          -203
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0030",
+      "origin": [
+        -6360.0,
+        1272.0,
+        -432
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1710,
+          55,
+          -647
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0031",
+      "origin": [
+        -6312.0,
+        5256.0,
+        672
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1709,
+          78,
+          -730
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0032",
+      "origin": [
+        -6024.0,
+        -6792.0,
+        -144
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1703,
+          61,
+          -479
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0033",
+      "origin": [
+        -6024.0,
+        6120.0,
+        384
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1703,
+          72,
+          -748
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0034",
+      "origin": [
+        -6024.0,
+        6168.0,
+        480
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1703,
+          74,
+          -749
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0035",
+      "origin": [
+        -5928.0,
+        10872.0,
+        -672
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1701,
+          50,
+          -847
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0036",
+      "origin": [
+        -5880.0,
+        -20232.0,
+        -480
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1700,
+          54,
+          -199
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0037",
+      "origin": [
+        -5784.0,
+        11544.0,
+        -960
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1698,
+          44,
+          -861
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0038",
+      "origin": [
+        -5736.0,
+        -1800.0,
+        -192
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1697,
+          60,
+          -583
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0039",
+      "origin": [
+        -5736.0,
+        -2472.0,
+        0
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1697,
+          64,
+          -569
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0040",
+      "origin": [
+        -5688.0,
+        -1800.0,
+        -192
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1696,
+          60,
+          -583
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0041",
+      "origin": [
+        -5688.0,
+        -2472.0,
+        0
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1696,
+          64,
+          -569
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0042",
+      "origin": [
+        -5496.0,
+        16296.0,
+        -720
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1692,
+          49,
+          -960
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0043",
+      "origin": [
+        -5448.0,
+        -2232.0,
+        144
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1691,
+          67,
+          -574
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0044",
+      "origin": [
+        -5256.0,
+        11544.0,
+        -912
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1687,
+          45,
+          -861
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0045",
+      "origin": [
+        -4680.0,
+        1992.0,
+        -192
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1675,
+          60,
+          -662
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0046",
+      "origin": [
+        -3720.0,
+        9960.0,
+        -672
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1655,
+          50,
+          -828
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0047",
+      "origin": [
+        -3720.0,
+        -13224.0,
+        -576
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1655,
+          52,
+          -345
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0048",
+      "origin": [
+        -3672.0,
+        -5976.0,
+        -288
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1654,
+          58,
+          -496
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0049",
+      "origin": [
+        -3432.0,
+        -1560.0,
+        -384
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1649,
+          56,
+          -588
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0050",
+      "origin": [
+        -1752.0,
+        4776.0,
+        0
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1614,
+          64,
+          -720
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0051",
+      "origin": [
+        -1464.0,
+        -19368.0,
+        -384
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1608,
+          56,
+          -217
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0052",
+      "origin": [
+        -744.0,
+        4728.0,
+        192
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1593,
+          68,
+          -719
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0053",
+      "origin": [
+        -696.0,
+        21912.0,
+        -720
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1592,
+          49,
+          -1077
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0054",
+      "origin": [
+        -696.0,
+        21912.0,
+        -528
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1592,
+          53,
+          -1077
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0055",
+      "origin": [
+        -120.0,
+        -456.0,
+        -240
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1580,
+          59,
+          -611
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0056",
+      "origin": [
+        -72.0,
+        -360.0,
+        -240
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1579,
+          59,
+          -613
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0057",
+      "origin": [
+        -72.0,
+        -552.0,
+        -240
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1579,
+          59,
+          -609
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0058",
+      "origin": [
+        24.0,
+        -312.0,
+        -240
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1577,
+          59,
+          -614
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0059",
+      "origin": [
+        24.0,
+        -600.0,
+        -240
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1577,
+          59,
+          -608
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0060",
+      "origin": [
+        120.0,
+        -360.0,
+        -240
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1575,
+          59,
+          -613
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0061",
+      "origin": [
+        120.0,
+        -552.0,
+        -240
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1575,
+          59,
+          -609
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0062",
+      "origin": [
+        168.0,
+        -456.0,
+        -240
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1574,
+          59,
+          -611
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0063",
+      "origin": [
+        288.0,
+        1176.0,
+        96
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "double",
+      "source_cells": [
+        [
+          -1572,
+          66,
+          -645
+        ],
+        [
+          -1571,
+          66,
+          -645
+        ]
+      ],
+      "source_type": "right",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 2,
+      "max_loot_entities": 4,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0064",
+      "origin": [
+        792.0,
+        -17784.0,
+        624
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1561,
+          77,
+          -250
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0065",
+      "origin": [
+        840.0,
+        8328.0,
+        96
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1560,
+          66,
+          -794
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0066",
+      "origin": [
+        840.0,
+        -17784.0,
+        528
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1560,
+          75,
+          -250
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0067",
+      "origin": [
+        984.0,
+        -4056.0,
+        -480
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1557,
+          54,
+          -536
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0068",
+      "origin": [
+        1512.0,
+        -14520.0,
+        -48
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1546,
+          63,
+          -318
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0069",
+      "origin": [
+        1800.0,
+        -8664.0,
+        -96
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1540,
+          62,
+          -440
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0070",
+      "origin": [
+        1848.0,
+        -19560.0,
+        -1248
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1539,
+          38,
+          -213
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0071",
+      "origin": [
+        2136.0,
+        -6600.0,
+        0
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1533,
+          64,
+          -483
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0072",
+      "origin": [
+        2376.0,
+        -168.0,
+        672
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1528,
+          78,
+          -617
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0073",
+      "origin": [
+        2856.0,
+        -11016.0,
+        -432
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1518,
+          55,
+          -391
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0074",
+      "origin": [
+        3192.0,
+        8376.0,
+        -480
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1511,
+          54,
+          -795
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0075",
+      "origin": [
+        3432.0,
+        -12600.0,
+        -528
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1506,
+          53,
+          -358
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0076",
+      "origin": [
+        3624.0,
+        -6264.0,
+        -288
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1502,
+          58,
+          -490
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0077",
+      "origin": [
+        3768.0,
+        648.0,
+        144
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1499,
+          67,
+          -634
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0078",
+      "origin": [
+        3864.0,
+        -12360.0,
+        -1008
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1497,
+          43,
+          -363
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0079",
+      "origin": [
+        4056.0,
+        7080.0,
+        -720
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1493,
+          49,
+          -768
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0080",
+      "origin": [
+        4632.0,
+        552.0,
+        -816
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1481,
+          47,
+          -632
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0081",
+      "origin": [
+        4632.0,
+        456.0,
+        -816
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1481,
+          47,
+          -630
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0082",
+      "origin": [
+        4680.0,
+        552.0,
+        -816
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1480,
+          47,
+          -632
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0083",
+      "origin": [
+        4680.0,
+        456.0,
+        -816
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1480,
+          47,
+          -630
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0084",
+      "origin": [
+        4776.0,
+        552.0,
+        -816
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1478,
+          47,
+          -632
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0085",
+      "origin": [
+        4776.0,
+        456.0,
+        -816
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1478,
+          47,
+          -630
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0086",
+      "origin": [
+        4776.0,
+        -264.0,
+        -528
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1478,
+          53,
+          -615
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0087",
+      "origin": [
+        4824.0,
+        552.0,
+        -816
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1477,
+          47,
+          -632
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0088",
+      "origin": [
+        4824.0,
+        456.0,
+        -816
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1477,
+          47,
+          -630
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0089",
+      "origin": [
+        4824.0,
+        -264.0,
+        -528
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1477,
+          53,
+          -615
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0090",
+      "origin": [
+        4920.0,
+        552.0,
+        -816
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1475,
+          47,
+          -632
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0091",
+      "origin": [
+        4920.0,
+        456.0,
+        -816
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1475,
+          47,
+          -630
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0092",
+      "origin": [
+        4968.0,
+        552.0,
+        -816
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1474,
+          47,
+          -632
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0093",
+      "origin": [
+        4968.0,
+        456.0,
+        -816
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1474,
+          47,
+          -630
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0094",
+      "origin": [
+        5016.0,
+        22296.0,
+        -672
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1473,
+          50,
+          -1085
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0095",
+      "origin": [
+        5064.0,
+        22872.0,
+        -672
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1472,
+          50,
+          -1097
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0096",
+      "origin": [
+        5256.0,
+        13848.0,
+        -624
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1468,
+          51,
+          -909
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0097",
+      "origin": [
+        5304.0,
+        22632.0,
+        -480
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1467,
+          54,
+          -1092
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0098",
+      "origin": [
+        5352.0,
+        13800.0,
+        -672
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1466,
+          50,
+          -908
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0099",
+      "origin": [
+        7896.0,
+        -15480.0,
+        -624
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1413,
+          51,
+          -298
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0100",
+      "origin": [
+        8856.0,
+        -7608.0,
+        -672
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1393,
+          50,
+          -462
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0101",
+      "origin": [
+        9000.0,
+        -5304.0,
+        -720
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1390,
+          49,
+          -510
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0102",
+      "origin": [
+        9144.0,
+        6360.0,
+        -672
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1387,
+          50,
+          -753
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0103",
+      "origin": [
+        9288.0,
+        7992.0,
+        -768
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1384,
+          48,
+          -787
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0104",
+      "origin": [
+        10344.0,
+        -4920.0,
+        240
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1362,
+          69,
+          -518
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0105",
+      "origin": [
+        10440.0,
+        -7128.0,
+        -624
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1360,
+          51,
+          -472
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0106",
+      "origin": [
+        10488.0,
+        20808.0,
+        -240
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1359,
+          59,
+          -1054
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0107",
+      "origin": [
+        14808.0,
+        2088.0,
+        -1200
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1269,
+          39,
+          -664
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0108",
+      "origin": [
+        14808.0,
+        2040.0,
+        -1200
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1269,
+          39,
+          -663
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0109",
+      "origin": [
+        15528.0,
+        -14952.0,
+        -672
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1254,
+          50,
+          -309
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0110",
+      "origin": [
+        15768.0,
+        -15096.0,
+        -720
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1249,
+          49,
+          -306
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0111",
+      "origin": [
+        15816.0,
+        -15096.0,
+        -720
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1248,
+          49,
+          -306
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0112",
+      "origin": [
+        15912.0,
+        14616.0,
+        -672
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1246,
+          50,
+          -925
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0113",
+      "origin": [
+        16248.0,
+        14040.0,
+        96
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1239,
+          66,
+          -913
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0114",
+      "origin": [
+        17640.0,
+        14280.0,
+        960
+      ],
+      "angles": [
+        0,
+        90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1210,
+          84,
+          -918
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "north",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0115",
+      "origin": [
+        17832.0,
+        -3480.0,
+        -672
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1206,
+          50,
+          -548
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0116",
+      "origin": [
+        18984.0,
+        -3288.0,
+        -768
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1182,
+          48,
+          -552
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0117",
+      "origin": [
+        20184.0,
+        -7848.0,
+        -720
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1157,
+          49,
+          -457
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0118",
+      "origin": [
+        20904.0,
+        -8184.0,
+        -672
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1142,
+          50,
+          -450
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0119",
+      "origin": [
+        21864.0,
+        6792.0,
+        -1152
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1122,
+          40,
+          -762
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0120",
+      "origin": [
+        21912.0,
+        -1224.0,
+        -912
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1121,
+          45,
+          -595
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0121",
+      "origin": [
+        22104.0,
+        5160.0,
+        -1152
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1117,
+          40,
+          -728
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0122",
+      "origin": [
+        22488.0,
+        4296.0,
+        -1152
+      ],
+      "angles": [
+        0,
+        180,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1109,
+          40,
+          -710
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "west",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0123",
+      "origin": [
+        22632.0,
+        5784.0,
+        -816
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1106,
+          47,
+          -741
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "east",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    },
+    {
+      "id": "mrvn_mc_chest_0124",
+      "origin": [
+        22680.0,
+        6840.0,
+        -1104
+      ],
+      "angles": [
+        0,
+        -90,
+        0
+      ],
+      "size": "single",
+      "source_cells": [
+        [
+          -1105,
+          41,
+          -763
+        ]
+      ],
+      "source_type": "single",
+      "source_block": "minecraft:chest",
+      "facing": "south",
+      "weapon_rolls": 1,
+      "max_loot_entities": 2,
+      "cropped_half": false
+    }
+  ]
+}

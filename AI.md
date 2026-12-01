@@ -9,6 +9,8 @@ in-game checks described in each map's README through an automated test harness.
 
 The badge is a self-declaration. It is not a quality rating or a security review.
 
+The Apex S3 Survival Games conversion and its local preparation/release tooling also used OpenAI's Codex. Its release contains map-authored geometry and scripts; game textures, native shader buffers and complete game scripts are rebuilt or patched from the player's own installations.
+
 ## The original, human-built maps
 
 None of these levels were designed by AI. Each conversion starts from a map
