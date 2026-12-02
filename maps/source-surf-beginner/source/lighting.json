@@ -1,0 +1,30 @@
+{
+  "sun": "255 236 214 350",
+  "ambient": "200 210 225 100",
+  "bouncescale": 1.4,
+  "issues": [],
+  "budget": {
+    "engine_sha256": "58eb1a1b44b30275bdd21368de264d856bc310d37d93a0f76f111f0026913487",
+    "engine_profile_matched": true,
+    "world_meshes": 115,
+    "serialized_triangle_slots": 9696,
+    "odd_triangle_meshes": 12,
+    "serialized_index_count": 29088,
+    "all_visible_padded_index_estimate": 29124,
+    "material_sorts": 16,
+    "index_capacity": 3145728,
+    "index_capacity_fraction": 0.009258270263671875,
+    "material_sort_capacity_reported": 8192,
+    "draw_batch_capacity": 2048,
+    "draw_batches": null,
+    "scope": "world model only; includes disabled slots; excludes native model rendering",
+    "warnings": [
+      "pair-padding cost comes from Gravemind; the capacity comparison was locally re-audited",
+      "8192-sort loader limit is Gravemind research, not independently re-audited here",
+      "draw batches depend on runtime light masks and cannot be certified by mesh count",
+      "all-visible estimate exceeding capacity is not proof a selective-visibility map fails"
+    ],
+    "issues": [],
+    "path": "F:\\MRVN-custommaps-refresh-20261202\\build\\source-surf-beginner\\mp_source_surf_beginner.bsp"
+  }
+}

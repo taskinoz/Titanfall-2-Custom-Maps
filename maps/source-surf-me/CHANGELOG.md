@@ -1,5 +1,10 @@
 # Surf Me changelog
 
+## 0.1.2 (2026-12-02)
+
+- Neutral ambient fill, stronger bounce lighting, and clearer sun shadows.
+- Fresh 1920x1080 in-game loading screen captured with the updated lighting.
+
 ## 0.1.1 (2026-11-19)
 
 - Exclude the sky dome from dynamic sun shadows, removing false shadow edges. Rebake lighting with the corrected compiler.

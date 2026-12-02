@@ -1,4 +1,4 @@
-# Surf Beginner 0.2.1
+# Surf Beginner 0.2.2
 
 surf_beginner, a Counter-Strike: Source surf map by an unconfirmed author,
 converted for Titanfall 2 / Northstar. Original BSP source:

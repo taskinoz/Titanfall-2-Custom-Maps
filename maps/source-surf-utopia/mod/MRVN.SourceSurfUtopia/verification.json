@@ -1,23 +1,98 @@
 {
-  "version": "0.1.3",
-  "source_sha256": "66df8e0e6ef535cc10021910063a4e5bffa3896976c452fe5cf64727efefa1bb",
-  "source_brushes": 5135,
-  "added_jail_floor_bands": 5,
-  "floor_bounds": {
-    "mins": [
-      0,
-      1152,
-      -10256
-    ],
-    "maxs": [
-      192,
-      1216,
-      -10240
-    ]
-  },
-  "native_client_jail_render": true,
-  "native_floor_band_probes": 5,
-  "native_floor_clearance_passed": true,
-  "bsp_validation_issues": [],
-  "human_full_course_completion": false
+  "schema_version": "1.0",
+  "tool": "northstar_harness",
+  "target": "r2",
+  "operation": "map-runtime:mp_source_surf_utopia:surf",
+  "status": "success",
+  "verification": "runtime",
+  "duration_ms": 83350,
+  "artifacts": [
+    {
+      "path": "view0.png",
+      "type": "screenshot"
+    },
+    {
+      "path": "view1.png",
+      "type": "screenshot"
+    },
+    {
+      "path": "report.json",
+      "type": "report"
+    },
+    {
+      "path": "nslog.txt",
+      "type": "log"
+    }
+  ],
+  "checks": [
+    {
+      "name": "map loaded",
+      "passed": true
+    },
+    {
+      "name": "checks finished",
+      "passed": true
+    },
+    {
+      "name": "spawn_probe[0] floor and pilot clearance",
+      "passed": true
+    },
+    {
+      "name": "spawn_probe[1] floor and pilot clearance",
+      "passed": true
+    },
+    {
+      "name": "spawn_probe[2] floor and pilot clearance",
+      "passed": true
+    },
+    {
+      "name": "spawn_probe[3] floor and pilot clearance",
+      "passed": true
+    },
+    {
+      "name": "spawn_probe[4] floor and pilot clearance",
+      "passed": true
+    },
+    {
+      "name": "spawn_probe[5] floor and pilot clearance",
+      "passed": true
+    },
+    {
+      "name": "spawn_probe[6] floor and pilot clearance",
+      "passed": true
+    },
+    {
+      "name": "spawn_probe[7] floor and pilot clearance",
+      "passed": true
+    },
+    {
+      "name": "view[0] captured",
+      "passed": true
+    },
+    {
+      "name": "view[1] captured",
+      "passed": true
+    },
+    {
+      "name": "view0.png not blank or black",
+      "passed": true
+    },
+    {
+      "name": "view1.png not blank or black",
+      "passed": true
+    },
+    {
+      "name": "no script errors",
+      "passed": true
+    },
+    {
+      "name": "height expectations",
+      "passed": true
+    },
+    {
+      "name": "no crash dumps",
+      "passed": true
+    }
+  ],
+  "errors": []
 }

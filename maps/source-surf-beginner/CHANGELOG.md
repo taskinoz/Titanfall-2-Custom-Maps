@@ -1,5 +1,10 @@
 # Surf Beginner changelog
 
+## 0.2.2 (2026-12-02)
+
+- Neutral ambient fill, stronger bounce lighting, and clearer sun shadows.
+- Fresh 1920x1080 in-game loading screen captured with the updated lighting.
+
 ## 0.2.1 (2026-11-22)
 
 - Thunderstore listing text cleanup; the runtime package is unchanged.
