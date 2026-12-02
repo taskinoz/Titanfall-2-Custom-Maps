@@ -2,7 +2,8 @@
 "classname" "worldspawn"
 "skyname" "sky_day01_01"
 "_lightmapscale" "16"
-"_bouncescale" "0"
+"_remap_luxelsize" "16"
+"_bouncescale" "1"
 "_skyocclusion" "1"
 "_skysamples" "128"
 "_skyfixedpattern" "1"
@@ -65526,6 +65527,134 @@
 ( 4665 -459 663.36 ) ( 4665 -453 663.36 ) ( 4665 -453 656.64 ) world/minecraft_ports/glitch/_torch_flame 0 0 0 0.1875 0.1875 0 0 0
 ( 4665 -453 663.36 ) ( 4656 -453 663.36 ) ( 4656 -453 656.64 ) world/minecraft_ports/glitch/_torch_flame 0 0 0 0.1875 0.1875 0 0 0
 ( 4656 -453 663.36 ) ( 4656 -459 663.36 ) ( 4656 -459 656.64 ) world/minecraft_ports/glitch/_torch_flame 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( -48 -336 375 ) ( -96 -336 375 ) ( -96 -480 375 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( -96 -480 378 ) ( -96 -336 378 ) ( -48 -336 378 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( -96 -480 378 ) ( -48 -480 378 ) ( -48 -480 375 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( -48 -480 378 ) ( -48 -336 378 ) ( -48 -336 375 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( -48 -336 378 ) ( -96 -336 378 ) ( -96 -336 375 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( -96 -336 378 ) ( -96 -480 378 ) ( -96 -480 375 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 144 -384 135 ) ( -48 -384 135 ) ( -48 -432 135 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( -48 -432 138 ) ( -48 -384 138 ) ( 144 -384 138 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( -48 -432 138 ) ( 144 -432 138 ) ( 144 -432 135 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 144 -432 138 ) ( 144 -384 138 ) ( 144 -384 135 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 144 -384 138 ) ( -48 -384 138 ) ( -48 -384 135 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( -48 -384 138 ) ( -48 -432 138 ) ( -48 -432 135 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 912 48 231 ) ( 864 48 231 ) ( 864 0 231 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 864 0 234 ) ( 864 48 234 ) ( 912 48 234 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 864 0 234 ) ( 912 0 234 ) ( 912 0 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 912 0 234 ) ( 912 48 234 ) ( 912 48 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 912 48 234 ) ( 864 48 234 ) ( 864 48 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 864 48 234 ) ( 864 0 234 ) ( 864 0 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 1344 96 231 ) ( 912 96 231 ) ( 912 48 231 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 912 48 234 ) ( 912 96 234 ) ( 1344 96 234 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 912 48 234 ) ( 1344 48 234 ) ( 1344 48 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1344 48 234 ) ( 1344 96 234 ) ( 1344 96 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1344 96 234 ) ( 912 96 234 ) ( 912 96 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 912 96 234 ) ( 912 48 234 ) ( 912 48 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 2640 384 -393 ) ( 1104 384 -393 ) ( 1104 336 -393 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1104 336 -390 ) ( 1104 384 -390 ) ( 2640 384 -390 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1104 336 -390 ) ( 2640 336 -390 ) ( 2640 336 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2640 336 -390 ) ( 2640 384 -390 ) ( 2640 384 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2640 384 -390 ) ( 1104 384 -390 ) ( 1104 384 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1104 384 -390 ) ( 1104 336 -390 ) ( 1104 336 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 2592 336 -393 ) ( 1104 336 -393 ) ( 1104 288 -393 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1104 288 -390 ) ( 1104 336 -390 ) ( 2592 336 -390 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1104 288 -390 ) ( 2592 288 -390 ) ( 2592 288 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2592 288 -390 ) ( 2592 336 -390 ) ( 2592 336 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2592 336 -390 ) ( 1104 336 -390 ) ( 1104 336 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1104 336 -390 ) ( 1104 288 -390 ) ( 1104 288 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 2640 432 -393 ) ( 1152 432 -393 ) ( 1152 384 -393 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1152 384 -390 ) ( 1152 432 -390 ) ( 2640 432 -390 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1152 384 -390 ) ( 2640 384 -390 ) ( 2640 384 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2640 384 -390 ) ( 2640 432 -390 ) ( 2640 432 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2640 432 -390 ) ( 1152 432 -390 ) ( 1152 432 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1152 432 -390 ) ( 1152 384 -390 ) ( 1152 384 -393 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 1392 288 231 ) ( 1344 288 231 ) ( 1344 96 231 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1344 96 234 ) ( 1344 288 234 ) ( 1392 288 234 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1344 96 234 ) ( 1392 96 234 ) ( 1392 96 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1392 96 234 ) ( 1392 288 234 ) ( 1392 288 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1392 288 234 ) ( 1344 288 234 ) ( 1344 288 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1344 288 234 ) ( 1344 96 234 ) ( 1344 96 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 2400 624 231 ) ( 2352 624 231 ) ( 2352 432 231 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 2352 432 234 ) ( 2352 624 234 ) ( 2400 624 234 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 2352 432 234 ) ( 2400 432 234 ) ( 2400 432 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2400 432 234 ) ( 2400 624 234 ) ( 2400 624 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2400 624 234 ) ( 2352 624 234 ) ( 2352 624 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2352 624 234 ) ( 2352 432 234 ) ( 2352 432 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 2832 672 231 ) ( 2400 672 231 ) ( 2400 624 231 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 2400 624 234 ) ( 2400 672 234 ) ( 2832 672 234 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 2400 624 234 ) ( 2832 624 234 ) ( 2832 624 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2832 624 234 ) ( 2832 672 234 ) ( 2832 672 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2832 672 234 ) ( 2400 672 234 ) ( 2400 672 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2400 672 234 ) ( 2400 624 234 ) ( 2400 624 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 2880 720 231 ) ( 2832 720 231 ) ( 2832 672 231 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 2832 672 234 ) ( 2832 720 234 ) ( 2880 720 234 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 2832 672 234 ) ( 2880 672 234 ) ( 2880 672 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2880 672 234 ) ( 2880 720 234 ) ( 2880 720 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2880 720 234 ) ( 2832 720 234 ) ( 2832 720 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2832 720 234 ) ( 2832 672 234 ) ( 2832 672 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 3744 1152 135 ) ( 3600 1152 135 ) ( 3600 1104 135 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 3600 1104 138 ) ( 3600 1152 138 ) ( 3744 1152 138 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 3600 1104 138 ) ( 3744 1104 138 ) ( 3744 1104 135 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3744 1104 138 ) ( 3744 1152 138 ) ( 3744 1152 135 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3744 1152 138 ) ( 3600 1152 138 ) ( 3600 1152 135 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3600 1152 138 ) ( 3600 1104 138 ) ( 3600 1104 135 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 3792 1200 231 ) ( 3744 1200 231 ) ( 3744 1056 231 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 3744 1056 234 ) ( 3744 1200 234 ) ( 3792 1200 234 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 3744 1056 234 ) ( 3792 1056 234 ) ( 3792 1056 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3792 1056 234 ) ( 3792 1200 234 ) ( 3792 1200 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3792 1200 234 ) ( 3744 1200 234 ) ( 3744 1200 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3744 1200 234 ) ( 3744 1056 234 ) ( 3744 1056 231 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 3840 1200 375 ) ( 3792 1200 375 ) ( 3792 1056 375 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 3792 1056 378 ) ( 3792 1200 378 ) ( 3840 1200 378 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 3792 1056 378 ) ( 3840 1056 378 ) ( 3840 1056 375 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3840 1056 378 ) ( 3840 1200 378 ) ( 3840 1200 375 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3840 1200 378 ) ( 3792 1200 378 ) ( 3792 1200 375 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 3792 1200 378 ) ( 3792 1056 378 ) ( 3792 1056 375 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 1392 288 -336 ) ( 1344 288 -336 ) ( 1344 240 -336 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1344 240 192 ) ( 1344 288 192 ) ( 1392 288 192 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1344 240 192 ) ( 1392 240 192 ) ( 1392 240 -336 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1392 240 192 ) ( 1392 288 192 ) ( 1392 288 -336 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 1392 288 192 ) ( 1344 288 192 ) ( 1344 288 -336 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 1344 288 192 ) ( 1344 240 192 ) ( 1344 240 -336 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+}
+{
+( 2400 480 -384 ) ( 2352 480 -384 ) ( 2352 432 -384 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2352 432 192 ) ( 2352 480 192 ) ( 2400 480 192 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2352 432 192 ) ( 2400 432 192 ) ( 2400 432 -384 ) world/minecraft_ports/glitch/water_still 0 0 0 0.1875 0.1875 0 0 0
+( 2400 432 192 ) ( 2400 480 192 ) ( 2400 480 -384 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2400 480 192 ) ( 2352 480 192 ) ( 2352 480 -384 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
+( 2352 480 192 ) ( 2352 432 192 ) ( 2352 432 -384 ) world/minecraft_ports/glitch/_nodraw_ns 0 0 0 0.1875 0.1875 0 0 0
 }
 {
 patchDef2
