@@ -1,5 +1,10 @@
 # Glitch (Minecraft) changelog
 
+## 0.5.5 (2026-12-29)
+
+- Fix the texture pak not matching the map in 0.5.4.
+- Rebuild with the current MRVN-Radiant compiler and refreshed baked lighting.
+
 ## 0.5.4 (2026-12-02)
 
 - Rebuild with the current compiler and one-bounce lighting.

@@ -1,6 +1,6 @@
 {
   "Name": "MRVN.MinecraftUma",
-  "Version": "0.5.4",
+  "Version": "0.5.5",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "UMA (Minecraft). Original Minecraft build by BirthdayTrain",
