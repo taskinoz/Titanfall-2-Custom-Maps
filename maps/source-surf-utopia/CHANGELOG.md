@@ -1,5 +1,11 @@
 # Surf Utopia changelog
 
+## 0.1.7 (2026-12-29)
+
+- Darker, less washed-out lighting: shaded and indoor areas have contrast again.
+- Rebuild with MRVN-Radiant 0.4.0.
+- New loading screen and icon showing the current lighting.
+
 ## 0.1.6 (2026-12-02)
 
 - Neutral ambient fill, stronger bounce lighting, and clearer sun shadows.
