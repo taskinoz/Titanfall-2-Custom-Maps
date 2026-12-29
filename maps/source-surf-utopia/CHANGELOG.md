@@ -1,5 +1,10 @@
 # Surf Utopia changelog
 
+## 0.1.8 (2026-12-29)
+
+- New Thunderstore and mod descriptions, and an up-to-date package README.
+- The map, lighting and loading screen are unchanged from 0.1.7.
+
 ## 0.1.7 (2026-12-29)
 
 - Darker, less washed-out lighting: shaded and indoor areas have contrast again.

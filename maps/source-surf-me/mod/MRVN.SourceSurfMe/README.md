@@ -1,4 +1,4 @@
-# Surf Me 0.1.0
+# Surf Me 0.1.4
 
 surf_me by **not_a_zombie** (bonus 1 by Xtra_Festive, bonus 2 by Malt, bonuses 3
 and 4 by not_a_zombie), converted for Titanfall 2 / Northstar.
@@ -23,3 +23,9 @@ This is a converted preview. The four bonus areas are converted but have no
 separate timers or leaderboard categories. Player-name filters, animated flames,
 particles, overlays, normal maps and water are not reproduced. Wall tops that can
 be stood on in the original can be stood on here too.
+
+## Latest changes
+
+- 0.1.4: new descriptions. The map itself is the same as 0.1.3.
+- 0.1.3: darker, less washed-out lighting, orange torchlight, and a new loading
+  screen and icon.

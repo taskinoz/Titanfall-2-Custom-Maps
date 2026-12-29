@@ -1,9 +1,9 @@
 {
   "Name": "MRVN.SourceSurfUtopia",
-  "Version": "0.1.7",
+  "Version": "0.1.8",
   "LoadPriority": 200,
   "RequiredOnClient": true,
-  "Description": "Surf Utopia: a Source surf map converted for Titanfall 2. Use the Surf mode for timed runs.",
+  "Description": "Surf Utopia: the classic Counter-Strike surf map converted for Titanfall 2. Use the Surf mode for timed runs.",
   "Localisation": [
     "resource/mp_source_surf_utopia_%language%.txt"
   ],
